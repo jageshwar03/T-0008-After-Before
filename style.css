@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+height:60vh;
+width: 40vw; 
+background-color: rgb(1, 1, 76);
+display: flex;
+justify-content: center;
+align-items: center;
+}
+main h1{
+    color: azure;
+    
+}
+
+main h1:hover{
+color: greenyellow;
+font-size: 30px;
+}
+
+
+main h1::before{
+ content: "";
+ position: absolute;
+ width: 200px;
+ height: 1px;
+ background-color: rgb(255, 255, 255);
+ top: 50%;
+ left: 35%;
+}
+
+main h1::after{
+content: "";
+ position: absolute;
+ width: 200px;
+ height: 1px;
+ background-color: rgb(255, 255, 255);
+ top: 50%;
+ right: 34.8%; 
+}
+
+
